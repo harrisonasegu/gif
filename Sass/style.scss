@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+// This section is the full wrap for the footer section
+.gif-wrap {
+    &>.wrap {
+        background-image: url(../gif/gif5.gif);
+        display: flex;
+        justify-content: space-between;
+        row-gap: 20px;
+        column-gap: 30px;
+        margin-top: 100px;
+        color: #fff;
+        line-height: 35px;
+        padding: 80px;
+
+        h2 {
+            font-size: 25px;
+        }
+
+        a, p {
+            color: #fff;
+            font-size: 14px;
+        }
+    }
+}
+
+// Media Query for the codes
+@media (min-width: 200px) and (max-width: 650px) {
+    .gif-wrap {
+        &>.wrap {
+            background-image: url(../gif/gif5.gif);
+            display: flex;
+            justify-content: left;
+            flex-direction: column;
+            row-gap: 20px;
+            column-gap: 30px;
+            margin-top: 50px;
+            color: #fff;
+            line-height: 35px;
+            padding: 20px;
+    
+            h2 {
+                font-size: 20px;
+            }
+    
+            a, p {
+                color: #fff;
+                font-size: 14px;
+            }
+        }
+    }
+}
